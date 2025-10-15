@@ -1,11 +1,34 @@
-/* 
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.mi-contenedor {
+  max-width: 80%;
+  padding: 0 15px;
+  margin: 0 auto;
+}
 
-*/
+
+.navbar {
+  margin: 0;
+  padding: 0 !important;
+  border: none;
+  box-shadow: none;
+}
+
+
+.jumbotron {
+  background-color: #ebeef1;
+  border-radius: 0.3rem;
+}
+=
+.card {
+  transition: transform 0.2s ease;
+  
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
